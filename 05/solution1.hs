@@ -1,5 +1,3 @@
-import Debug.Trace
-
 splitBy :: Char -> String -> [String]
 splitBy delimiter input
     | null input = []
